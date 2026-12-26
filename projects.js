@@ -25,55 +25,55 @@ window.PROJECTS = [
     "figures": [
       {
         "file": "wellness-prototype",
-        "filePath": "assets/wellness-prototype.png",
+        "filePath": "wellness-prototype.png",
         "title": "Completed prototype",
         "page": 13
       },
       {
         "file": "wellness-final-wiring",
-        "filePath": "assets/wellness-final-wiring.png",
+        "filePath": "wellness-final-wiring.png",
         "title": "Final breadboard wiring (Tinkercad)",
         "page": 4
       },
       {
         "file": "wellness-final-schematic",
-        "filePath": "assets/wellness-final-schematic.png",
+        "filePath": "wellness-final-schematic.png",
         "title": "Final circuit schematic",
         "page": 5
       },
       {
         "file": "wellness-initial-wiring",
-        "filePath": "assets/wellness-initial-wiring.png",
+        "filePath": "wellness-initial-wiring.png",
         "title": "Initial breadboard design",
         "page": 3
       },
       {
         "file": "wellness-initial-schematic",
-        "filePath": "assets/wellness-initial-schematic.png",
+        "filePath": "wellness-initial-schematic.png",
         "title": "Initial circuit schematic",
         "page": 3
       },
       {
         "file": "wellness-enclosure",
-        "filePath": "assets/wellness-enclosure.png",
+        "filePath": "wellness-enclosure.png",
         "title": "Final enclosure CAD model",
         "page": 49
       },
       {
         "file": "wellness-front-cad",
-        "filePath": "assets/wellness-front-cad.png",
+        "filePath": "wellness-front-cad.png",
         "title": "Dimensioned front-face sketch",
         "page": 44
       },
       {
         "file": "wellness-parts",
-        "filePath": "assets/wellness-parts.png",
+        "filePath": "wellness-parts.png",
         "title": "Final printed components",
         "page": 11
       },
       {
         "file": "wellness-breadboard",
-        "filePath": "assets/wellness-breadboard.png",
+        "filePath": "wellness-breadboard.png",
         "title": "Breadboard and sensor integration",
         "page": 12
       }
@@ -104,46 +104,46 @@ window.PROJECTS = [
     "figures": [
       {
         "file": "sensors-dht",
-        "filePath": "assets/sensors-dht.png",
+        "filePath": "sensors-dht.png",
         "title": "DHT threshold logic schematic",
         "page": 3,
         "note": "Switch models the threshold condition, not the literal DHT wiring."
       },
       {
         "file": "sensors-dht-build",
-        "filePath": "assets/sensors-dht-build.png",
+        "filePath": "sensors-dht-build.png",
         "title": "DHT breadboard tests",
         "page": 7
       },
       {
         "file": "sensors-light",
-        "filePath": "assets/sensors-light.png",
+        "filePath": "sensors-light.png",
         "title": "Photoresistor threshold logic schematic",
         "page": 4,
         "note": "Switch is a simplified functional representation."
       },
       {
         "file": "sensors-light-build",
-        "filePath": "assets/sensors-light-build.png",
+        "filePath": "sensors-light-build.png",
         "title": "Two-pin photoresistor circuit",
         "page": 9
       },
       {
         "file": "sensors-light-low",
-        "filePath": "assets/sensors-light-low.png",
+        "filePath": "sensors-light-low.png",
         "title": "Three-pin photoresistor circuit",
         "page": 11
       },
       {
         "file": "sensors-pot",
-        "filePath": "assets/sensors-pot.png",
+        "filePath": "sensors-pot.png",
         "title": "Potentiometer simulation",
         "page": 6,
         "note": "Functional simulation; actual LED was driven by Arduino pin 8."
       },
       {
         "file": "sensors-pot-build",
-        "filePath": "assets/sensors-pot-build.png",
+        "filePath": "sensors-pot-build.png",
         "title": "Potentiometer breadboard",
         "page": 13
       }
@@ -174,39 +174,39 @@ window.PROJECTS = [
     "figures": [
       {
         "file": "arduino-blink",
-        "filePath": "assets/arduino-blink.png",
+        "filePath": "arduino-blink.png",
         "title": "Blink LED circuit",
         "page": 3
       },
       {
         "file": "arduino-blink-build",
-        "filePath": "assets/arduino-blink-build.png",
+        "filePath": "arduino-blink-build.png",
         "title": "Blink LED physical circuit",
         "page": 7
       },
       {
         "file": "arduino-wheel",
-        "filePath": "assets/arduino-wheel.png",
+        "filePath": "arduino-wheel.png",
         "title": "Six-LED wheel simulation variants",
         "page": 4,
         "note": "The circuit variants model switch/pushbutton behavior."
       },
       {
         "file": "arduino-wheel-build",
-        "filePath": "assets/arduino-wheel-build.png",
+        "filePath": "arduino-wheel-build.png",
         "title": "Six-LED wheel breadboard",
         "page": 10
       },
       {
         "file": "arduino-guess",
-        "filePath": "assets/arduino-guess.png",
+        "filePath": "arduino-guess.png",
         "title": "Binary guessing-game logic",
         "page": 6,
         "note": "XOR represents the firmware comparison; no physical XOR gate was used."
       },
       {
         "file": "arduino-guess-build",
-        "filePath": "assets/arduino-guess-build.png",
+        "filePath": "arduino-guess-build.png",
         "title": "Binary guessing-game physical tests",
         "page": 13
       }
@@ -237,37 +237,37 @@ window.PROJECTS = [
     "figures": [
       {
         "file": "pattern-comparators",
-        "filePath": "assets/pattern-comparators.png",
+        "filePath": "pattern-comparators.png",
         "title": "Independent equality comparators",
         "page": 4
       },
       {
         "file": "pattern-match",
-        "filePath": "assets/pattern-match.png",
+        "filePath": "pattern-match.png",
         "title": "Integrated comparator: all inputs low",
         "page": 5
       },
       {
         "file": "pattern-match-high",
-        "filePath": "assets/pattern-match-high.png",
+        "filePath": "pattern-match-high.png",
         "title": "Integrated comparator: all inputs high",
         "page": 6
       },
       {
         "file": "pattern-mismatch",
-        "filePath": "assets/pattern-mismatch.png",
+        "filePath": "pattern-mismatch.png",
         "title": "Integrated comparator: mismatched inputs",
         "page": 7
       },
       {
         "file": "pattern-build",
-        "filePath": "assets/pattern-build.png",
+        "filePath": "pattern-build.png",
         "title": "Completed wired circuit",
         "page": 11
       },
       {
         "file": "pattern-truth",
-        "filePath": "assets/pattern-truth.png",
+        "filePath": "pattern-truth.png",
         "title": "Final logic test results",
         "page": 11
       }
@@ -297,49 +297,49 @@ window.PROJECTS = [
     "figures": [
       {
         "file": "logic-and",
-        "filePath": "assets/logic-and.png",
+        "filePath": "logic-and.png",
         "title": "AND gate schematic",
         "page": 3
       },
       {
         "file": "logic-or",
-        "filePath": "assets/logic-or.png",
+        "filePath": "logic-or.png",
         "title": "OR gate schematic",
         "page": 4
       },
       {
         "file": "logic-xor",
-        "filePath": "assets/logic-xor.png",
+        "filePath": "logic-xor.png",
         "title": "XOR gate schematic",
         "page": 6
       },
       {
         "file": "logic-truth",
-        "filePath": "assets/logic-truth.png",
+        "filePath": "logic-truth.png",
         "title": "Truth-table comparison",
         "page": 7
       },
       {
         "file": "logic-and-build",
-        "filePath": "assets/logic-and-build.png",
+        "filePath": "logic-and-build.png",
         "title": "AND gate breadboard",
         "page": 8
       },
       {
         "file": "logic-or-build",
-        "filePath": "assets/logic-or-build.png",
+        "filePath": "logic-or-build.png",
         "title": "OR gate breadboard",
         "page": 9
       },
       {
         "file": "logic-xor-build",
-        "filePath": "assets/logic-xor-build.png",
+        "filePath": "logic-xor-build.png",
         "title": "XOR gate breadboard",
         "page": 10
       },
       {
         "file": "logic-unknown",
-        "filePath": "assets/logic-unknown.png",
+        "filePath": "logic-unknown.png",
         "title": "Unknown gate test",
         "page": 11
       }
@@ -370,85 +370,85 @@ window.PROJECTS = [
     "figures": [
       {
         "file": "diodes-forward",
-        "filePath": "assets/diodes-forward.png",
+        "filePath": "diodes-forward.png",
         "title": "Rectifier diode: forward bias",
         "page": 3
       },
       {
         "file": "diodes-reverse",
-        "filePath": "assets/diodes-reverse.png",
+        "filePath": "diodes-reverse.png",
         "title": "Rectifier diode: reverse bias",
         "page": 3
       },
       {
         "file": "diodes-led-forward",
-        "filePath": "assets/diodes-led-forward.png",
+        "filePath": "diodes-led-forward.png",
         "title": "LED: forward bias",
         "page": 4
       },
       {
         "file": "diodes-led-reverse",
-        "filePath": "assets/diodes-led-reverse.png",
+        "filePath": "diodes-led-reverse.png",
         "title": "LED: reverse bias",
         "page": 5
       },
       {
         "file": "diodes-bjt",
-        "filePath": "assets/diodes-bjt.png",
+        "filePath": "diodes-bjt.png",
         "title": "NPN BJT circuit",
         "page": 6
       },
       {
         "file": "diodes-mosfet",
-        "filePath": "assets/diodes-mosfet.png",
+        "filePath": "diodes-mosfet.png",
         "title": "N-channel MOSFET circuit",
         "page": 7
       },
       {
         "file": "diodes-forward-data",
-        "filePath": "assets/diodes-forward-data.png",
+        "filePath": "diodes-forward-data.png",
         "title": "Forward-bias simulation readings",
         "page": 8
       },
       {
         "file": "diodes-reverse-data",
-        "filePath": "assets/diodes-reverse-data.png",
+        "filePath": "diodes-reverse-data.png",
         "title": "Reverse-bias simulation readings",
         "page": 10
       },
       {
         "file": "diodes-led-data",
-        "filePath": "assets/diodes-led-data.png",
+        "filePath": "diodes-led-data.png",
         "title": "LED reverse-bias simulation",
         "page": 12
       },
       {
         "file": "diodes-bjt-data",
-        "filePath": "assets/diodes-bjt-data.png",
+        "filePath": "diodes-bjt-data.png",
         "title": "BJT simulation, 0% potentiometer",
         "page": 14
       },
       {
         "file": "diodes-bjt-adjusted",
-        "filePath": "assets/diodes-bjt-adjusted.png",
+        "filePath": "diodes-bjt-adjusted.png",
         "title": "BJT simulation, adjusted potentiometer",
         "page": 15
       },
       {
         "file": "diodes-bjt-build",
-        "filePath": "assets/diodes-bjt-build.png",
+        "filePath": "diodes-bjt-build.png",
         "title": "Physical BJT setup",
         "page": 16
       },
       {
         "file": "diodes-mosfet-build",
-        "filePath": "assets/diodes-mosfet-build.png",
+        "filePath": "diodes-mosfet-build.png",
         "title": "MOSFET physical switching test",
         "page": 17
       },
       {
         "file": "diodes-mosfet-data",
-        "filePath": "assets/diodes-mosfet-data.png",
+        "filePath": "diodes-mosfet-data.png",
         "title": "MOSFET simulation readings",
         "page": 18
       }
@@ -479,85 +479,85 @@ window.PROJECTS = [
     "figures": [
       {
         "file": "resistors-series",
-        "filePath": "assets/resistors-series.png",
+        "filePath": "resistors-series.png",
         "title": "Known series circuit",
         "page": 3
       },
       {
         "file": "resistors-series-meters",
-        "filePath": "assets/resistors-series-meters.png",
+        "filePath": "resistors-series-meters.png",
         "title": "Series measurement configuration",
         "page": 4
       },
       {
         "file": "resistors-parallel",
-        "filePath": "assets/resistors-parallel.png",
+        "filePath": "resistors-parallel.png",
         "title": "Known parallel circuit",
         "page": 5
       },
       {
         "file": "resistors-parallel-meters",
-        "filePath": "assets/resistors-parallel-meters.png",
+        "filePath": "resistors-parallel-meters.png",
         "title": "Parallel measurement configuration",
         "page": 5
       },
       {
         "file": "resistors-unknown-series",
-        "filePath": "assets/resistors-unknown-series.png",
+        "filePath": "resistors-unknown-series.png",
         "title": "Unknown resistor: series circuit",
         "page": 6
       },
       {
         "file": "resistors-unknown-series-meters",
-        "filePath": "assets/resistors-unknown-series-meters.png",
+        "filePath": "resistors-unknown-series-meters.png",
         "title": "Unknown series resistor: measurement setup",
         "page": 7
       },
       {
         "file": "resistors-unknown-parallel",
-        "filePath": "assets/resistors-unknown-parallel.png",
+        "filePath": "resistors-unknown-parallel.png",
         "title": "Unknown resistor: parallel circuit",
         "page": 8
       },
       {
         "file": "resistors-unknown-parallel-meters",
-        "filePath": "assets/resistors-unknown-parallel-meters.png",
+        "filePath": "resistors-unknown-parallel-meters.png",
         "title": "Unknown parallel resistor: measurement setup",
         "page": 8
       },
       {
         "file": "resistors-series-data",
-        "filePath": "assets/resistors-series-data.png",
+        "filePath": "resistors-series-data.png",
         "title": "Known series circuit simulation",
         "page": 9
       },
       {
         "file": "resistors-parallel-data",
-        "filePath": "assets/resistors-parallel-data.png",
+        "filePath": "resistors-parallel-data.png",
         "title": "Known parallel circuit simulation",
         "page": 11
       },
       {
         "file": "resistors-series-ideal",
-        "filePath": "assets/resistors-series-ideal.png",
+        "filePath": "resistors-series-ideal.png",
         "title": "Ideal unknown series simulation",
         "page": 13
       },
       {
         "file": "resistors-unknown-series-data",
-        "filePath": "assets/resistors-unknown-series-data.png",
+        "filePath": "resistors-unknown-series-data.png",
         "title": "Experimental-value series simulation",
         "page": 14
       },
       {
         "file": "resistors-parallel-ideal",
-        "filePath": "assets/resistors-parallel-ideal.png",
+        "filePath": "resistors-parallel-ideal.png",
         "title": "Ideal unknown parallel simulation",
         "page": 15
       },
       {
         "file": "resistors-unknown-parallel-data",
-        "filePath": "assets/resistors-unknown-parallel-data.png",
+        "filePath": "resistors-unknown-parallel-data.png",
         "title": "Experimental-value parallel simulation",
         "page": 16
       }
@@ -609,4 +609,5 @@ window.PROJECTS = [
     "figures": []
   }
 ];
+
 

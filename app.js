@@ -18,7 +18,7 @@ function render(filter='all'){
  projects.filter(p=>filter==='all'||p.category===filter).forEach(p=>{
   const card=el('article','project');
   const thumb=el('div','project-thumb');
-  if(p.thumb){const img=el('img');img.src='assets/'+p.thumb+'.png';img.alt=p.name+' project figure';img.loading='lazy';thumb.append(img)}
+  if(p.thumb){const img=el('img');img.src=''+p.thumb+'.png';img.alt=p.name+' project figure';img.loading='lazy';thumb.append(img)}
   else{const box=el('div','text-thumb');box.append(el('small','',p.id==='thread'?'THREAD LAB':'ATHLETICS PLATFORM'),el('strong','',p.id==='thread'?'Research, connected.':'Teams, connected.'),el('span','',p.id==='thread'?'React / TypeScript / GitHub Pages':'Python / MongoDB / data automation'));thumb.append(box)}
   const body=el('div','project-body');body.append(el('small','',p.label),el('h3','',p.name),el('p','',p.summary),tagList(p.tags));
   const link=el('a','project-link');link.href='#'+p.id;link.append(el('span','','View case study'),el('span','','\u2197'));link.addEventListener('click',()=>lastTrigger=link);
@@ -116,4 +116,5 @@ let ticking=false;function updateScroll(){const offset=$('.nav').offsetHeight+70
 window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(updateScroll)}},{passive:true});
 window.addEventListener('resize',updateScroll);window.addEventListener('hashchange',syncHash);
 render();syncHash();updateScroll();observeReveal($$('.section-heading, .timeline article, .about > div, .contact-inner'));
+
 
